@@ -13,7 +13,7 @@ I head engineering at [The Developer Company](https://github.com/The-Developer-C
 Most of my product work lives in private repositories. The [portfolio](https://jkugsiya.github.io) covers the engineering behind each one.
 
 - **[TDCCommerce](https://tdccommerce.com):** a multi-tenant commerce ERP and storefront with 88 business modules. It processes about 9,000 orders a month, with each tenant on its own GCP deployment managed in Terraform.
-- **[ProofStory](https://proofstory.com):** an agent-first AI video platform. A chat agent with memory turns project footage and documents into edited videos.
+- **ProofStory:** an agent-first AI video platform. A chat agent with memory turns project footage and documents into edited videos.
 - **LeadMiner:** an AI research pipeline that reads California environmental filings and drafts cited, scored construction leads. Reporters approve 10+ a day.
 - **Bid-Board CRM:** a multi-tenant CRM for US contractors, with real-time GraphQL, an AWS SES email platform and a visual automation builder.
 - **TIA:** an embeddable AI agent for online stores, with RAG, voice, usage-based billing and human handoff.
