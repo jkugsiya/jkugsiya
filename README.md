@@ -21,7 +21,7 @@ Most of my product work lives in private repositories. The [portfolio](https://j
 ### Open Source
 
 - **[DeviceGate](https://github.com/jkugsiya/DeviceGate):** a self-hosted gateway that gives each of your machines its own key, model access, limits and usage tracking for Claude Code. Built with Next.js, Drizzle, SQLite and Better Auth.
-- Merged fixes in [Mantine](https://github.com/mantinedev/mantine), [Actual](https://github.com/actualbudget/actual), [React Spectrum](https://github.com/adobe/react-spectrum), [Orval](https://github.com/orval-labs/orval) and [Conform](https://github.com/edmundhung/conform).
+- Merged fixes in [Mantine](https://github.com/mantinedev/mantine), [Actual](https://github.com/actualbudget/actual), [React Spectrum](https://github.com/adobe/react-spectrum), [Orval](https://github.com/orval-labs/orval), [Conform](https://github.com/edmundhung/conform) and [Oppia Android](https://github.com/oppia/oppia-android).
 
 ### Stack
 
