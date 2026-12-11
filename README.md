@@ -23,6 +23,10 @@ Most of my product work lives in private repositories. The [portfolio](https://j
 - **[DeviceGate](https://github.com/jkugsiya/DeviceGate):** a self-hosted gateway that gives each of your machines its own key, model access, limits and usage tracking for Claude Code. Built with Next.js, Drizzle, SQLite and Better Auth.
 - Merged fixes in [Mantine](https://github.com/mantinedev/mantine), [Actual](https://github.com/actualbudget/actual), [React Spectrum](https://github.com/adobe/react-spectrum), [Orval](https://github.com/orval-labs/orval), [Conform](https://github.com/edmundhung/conform) and [Oppia Android](https://github.com/oppia/oppia-android).
 
+### Side Projects
+
+- **[Island Flyer VR](https://flight-sim-vr.vercel.app):** my VR port of [Island Flyer](https://github.com/ejekanshjain/flight-sim), a browser flight sim by Ekansh Jain. You fly it on a Meta Quest 2 with your bare hands or Touch controllers. Each of its 12 aircraft has a life-size cockpit, from a Cessna 172 to the Space Shuttle. Built with Three.js and WebXR. ([Code](https://github.com/jkugsiya/flight-sim-vr))
+
 ### Stack
 
 TypeScript · React · Next.js · Node.js · Bun · PostgreSQL · Drizzle · Redis · BullMQ · GraphQL · Better Auth · Vercel AI SDK · GCP · AWS · Terraform
